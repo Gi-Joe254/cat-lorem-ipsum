@@ -2,7 +2,7 @@ const blogs = document.querySelector('#blogs')
 
 async function handleDel(id) {
     try {
-        const res = await fetch(`http://localhost:3001/blogs/${id}` ,{
+        const res = await fetch(`https://cat-ipsum.onrender.com/blogs/${id}` ,{
             method: 'DELETE'
         })
         if(!res.ok) {
@@ -17,7 +17,7 @@ async function handleDel(id) {
 
 async function loadBlogs() {
     try {
-        const res = await fetch('http://localhost:3001/blogs')
+        const res = await fetch('https://cat-ipsum.onrender.com/blogs')
         if (!res.ok) throw new Error('Failed to fetch blogs')
         
         const data = await res.json()

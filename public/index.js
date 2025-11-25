@@ -15,7 +15,7 @@ async function handleSubmit(e) {
         time: new Date().toDateString()
     }
     try {
-        await fetch('http://localhost:3001/home', {
+        await fetch('https://cat-ipsum.onrender.com/home', {
             method: 'POST',
             headers: {'Content-Type':'application/json'},
             body: JSON.stringify(data)

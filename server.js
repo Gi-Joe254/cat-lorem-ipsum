@@ -6,7 +6,7 @@ import { sendRes } from "./utils/sendRes.js"
 import { delBlogs } from "./controllers/delBlogs.js"
 import { getBlogs } from "./controllers/getBlogs.js"
 
-const PORT = 3001
+const PORT = process.env.PORT || 3001
 const server = http.createServer( async(req, res)=> {
     res.setHeader('Access-Control-Allow-Origin', '*')
     res.setHeader('Access-Control-Allow-Methods', 'GET, POST, OPTIONS')
